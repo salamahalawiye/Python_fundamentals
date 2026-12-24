@@ -1,6 +1,4 @@
-"""
-Lagos Tech Week - Event Registration System (functions only)
-"""
+"""Lagos Tech Week - Event Registration System (functions only)"""
 
 import csv
 
